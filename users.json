@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "name": "John Doe",
+        "access_right": "admin",
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    {
+        "id": 2,
+        "name": "Jane Smith",
+        "access_right": "user",
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    {
+        "id": 3,
+        "name": "Mike Johnson",
+        "access_right": "user",
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    {
+        "id": 4,
+        "name": "Alice Brown",
+        "access_right": "user",
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    {
+        "id": 5,
+        "name": "Tom Lee",
+        "access_right": "admin",
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    {
+        "id": 6,
+        "name": "Emma Davis",
+        "access_right": "user",
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    {
+        "id": 7,
+        "name": "Chris Wilson",
+        "access_right": "user",
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    {
+        "id": 8,
+        "name": "Sophia Taylor",
+        "access_right": "user",
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    {
+        "id": 9,
+        "name": "Daniel White",
+        "access_right": "user",
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    {
+        "id": 10,
+        "name": "Olivia Harris",
+        "access_right": "admin",
+        "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    {
+        "id": 11,
+        "name": "Dmytro\\",
+        "access_right": "user",
+        "password": "b71967baf6842e5674d76c3b7fd0a7e8f227e83c83331378bc25f7f3f82883a3"
+    },
+    {
+        "id": 12,
+        "name": "Vadim",
+        "access_right": "user",
+        "password": "2f0597706f94ef5ffbe981d60057dd23d10997761004946b6288326a2662567c"
+    }
+]
